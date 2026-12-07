@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Animated banner: the Two-Pass Assembler name next to an editor. Lines of valid1.as are typed in and each one turns into hexadecimal bytes in valid1.ob. The branch bytes stay blank in the first pass and are filled in by the second pass, then a green status says 0 errors.">
+<style>
+text { white-space: pre; }
+.blink { animation: blink 1s steps(1) infinite; }
+@keyframes blink { 0% { opacity:1 } 50% { opacity:0 } 100% { opacity:0 } }
+.pill0 { transform-box: fill-box; transform-origin: center; animation: pill0 10s ease-in-out infinite; }
+@keyframes pill0 { 0% { opacity:0; transform:scale(.4) } 2% { opacity:0; transform:scale(.4) } 4% { opacity:1; transform:scale(1.15) } 5.5% { opacity:1; transform:scale(1) } 96% { opacity:1; transform:scale(1) } 100% { opacity:0; transform:scale(1) } }
+.pill1 { transform-box: fill-box; transform-origin: center; animation: pill1 10s ease-in-out infinite; }
+@keyframes pill1 { 0% { opacity:0; transform:scale(.4) } 4% { opacity:0; transform:scale(.4) } 6% { opacity:1; transform:scale(1.15) } 7.5% { opacity:1; transform:scale(1) } 96% { opacity:1; transform:scale(1) } 100% { opacity:0; transform:scale(1) } }
+.pill2 { transform-box: fill-box; transform-origin: center; animation: pill2 10s ease-in-out infinite; }
+@keyframes pill2 { 0% { opacity:0; transform:scale(.4) } 6% { opacity:0; transform:scale(.4) } 8% { opacity:1; transform:scale(1.15) } 9.5% { opacity:1; transform:scale(1) } 96% { opacity:1; transform:scale(1) } 100% { opacity:0; transform:scale(1) } }
+.pill3 { transform-box: fill-box; transform-origin: center; animation: pill3 10s ease-in-out infinite; }
+@keyframes pill3 { 0% { opacity:0; transform:scale(.4) } 8% { opacity:0; transform:scale(.4) } 10% { opacity:1; transform:scale(1.15) } 11.5% { opacity:1; transform:scale(1) } 96% { opacity:1; transform:scale(1) } 100% { opacity:0; transform:scale(1) } }
+.pill4 { transform-box: fill-box; transform-origin: center; animation: pill4 10s ease-in-out infinite; }
+@keyframes pill4 { 0% { opacity:0; transform:scale(.4) } 10% { opacity:0; transform:scale(.4) } 12% { opacity:1; transform:scale(1.15) } 13.5% { opacity:1; transform:scale(1) } 96% { opacity:1; transform:scale(1) } 100% { opacity:0; transform:scale(1) } }
+.hdr { animation: hdr 10s ease-in-out infinite; }
+@keyframes hdr { 0% { opacity:0 } 56% { opacity:0 } 58% { opacity:1 } 96% { opacity:1 } 100% { opacity:0 } }
+.cov0 { animation: cov0 10s linear infinite; transform: translateX(300px); }
+@keyframes cov0 { 0% { transform:translateX(0) } 4% { transform:translateX(0) } 8% { transform:translateX(300px) } 96% { transform:translateX(300px) } 100% { transform:translateX(0) } }
+.fl0 { opacity:0; animation: fl0 10s ease-in-out infinite; }
+@keyframes fl0 { 0% { opacity:0 } 7% { opacity:0 } 8.5% { opacity:.22 } 11% { opacity:0 } 100% { opacity:0 } }
+.hx0_0 { animation: hx0_0 10s ease-in-out infinite; }
+@keyframes hx0_0 { 0% { opacity:0 } 8% { opacity:0 } 10% { opacity:1 } 96% { opacity:1 } 100% { opacity:0 } }
+.cov1 { animation: cov1 10s linear infinite; transform: translateX(300px); }
+@keyframes cov1 { 0% { transform:translateX(0) } 10% { transform:translateX(0) } 14% { transform:translateX(300px) } 96% { transform:translateX(300px) } 100% { transform:translateX(0) } }
+.fl1 { opacity:0; animation: fl1 10s ease-in-out infinite; }
+@keyframes fl1 { 0% { opacity:0 } 13% { opacity:0 } 14.5% { opacity:.22 } 17% { opacity:0 } 100% { opacity:0 } }
+.hx1_0 { animation: hx1_0 10s ease-in-out infinite; }
+@keyframes hx1_0 { 0% { opacity:0 } 14% { opacity:0 } 16% { opacity:1 } 96% { opacity:1 } 100% { opacity:0 } }
+.cov2 { animation: cov2 10s linear infinite; transform: translateX(300px); }
+@keyframes cov2 { 0% { transform:translateX(0) } 16% { transform:translateX(0) } 20% { transform:translateX(300px) } 96% { transform:translateX(300px) } 100% { transform:translateX(0) } }
+.fl2 { opacity:0; animation: fl2 10s ease-in-out infinite; }
+@keyframes fl2 { 0% { opacity:0 } 19% { opacity:0 } 20.5% { opacity:.22 } 23% { opacity:0 } 100% { opacity:0 } }
+.hx2_0 { animation: hx2_0 10s ease-in-out infinite; }
+@keyframes hx2_0 { 0% { opacity:0 } 20% { opacity:0 } 22% { opacity:1 } 96% { opacity:1 } 100% { opacity:0 } }
+.cov3 { animation: cov3 10s linear infinite; transform: translateX(300px); }
+@keyframes cov3 { 0% { transform:translateX(0) } 22% { transform:translateX(0) } 26% { transform:translateX(300px) } 96% { transform:translateX(300px) } 100% { transform:translateX(0) } }
+.fl3 { opacity:0; animation: fl3 10s ease-in-out infinite; }
+@keyframes fl3 { 0% { opacity:0 } 25% { opacity:0 } 26.5% { opacity:.22 } 29% { opacity:0 } 100% { opacity:0 } }
+.hx3_0 { animation: hx3_0 10s ease-in-out infinite; }
+@keyframes hx3_0 { 0% { opacity:0 } 26% { opacity:0 } 28% { opacity:1 } 96% { opacity:1 } 100% { opacity:0 } }
+.cov4 { animation: cov4 10s linear infinite; transform: translateX(300px); }
+@keyframes cov4 { 0% { transform:translateX(0) } 28% { transform:translateX(0) } 32% { transform:translateX(300px) } 96% { transform:translateX(300px) } 100% { transform:translateX(0) } }
+.fl4 { opacity:0; animation: fl4 10s ease-in-out infinite; }
+@keyframes fl4 { 0% { opacity:0 } 31% { opacity:0 } 32.5% { opacity:.22 } 35% { opacity:0 } 100% { opacity:0 } }
+.hx4_0 { animation: hx4_0 10s ease-in-out infinite; }
+@keyframes hx4_0 { 0% { opacity:0 } 32% { opacity:0 } 34% { opacity:1 } 96% { opacity:1 } 100% { opacity:0 } }
+.cov5 { animation: cov5 10s linear infinite; transform: translateX(300px); }
+@keyframes cov5 { 0% { transform:translateX(0) } 34% { transform:translateX(0) } 38% { transform:translateX(300px) } 96% { transform:translateX(300px) } 100% { transform:translateX(0) } }
+.fl5 { opacity:0; animation: fl5 10s ease-in-out infinite; }
+@keyframes fl5 { 0% { opacity:0 } 37% { opacity:0 } 38.5% { opacity:.22 } 41% { opacity:0 } 100% { opacity:0 } }
+.hx5_0 { animation: hx5_0 10s ease-in-out infinite; }
+@keyframes hx5_0 { 0% { opacity:0 } 38% { opacity:0 } 40% { opacity:1 } 96% { opacity:1 } 100% { opacity:0 } }
+.unk { opacity:0; animation: unk 10s ease-in-out infinite; }
+@keyframes unk { 0% { opacity:0 } 38% { opacity:0 } 40% { opacity:1 } 70% { opacity:1 } 71% { opacity:0 } 100% { opacity:0 } }
+.fix { transform-box: fill-box; transform-origin: center; animation: fix 10s ease-in-out infinite; }
+@keyframes fix { 0% { opacity:0; transform:scale(.4) } 70% { opacity:0; transform:scale(.4) } 72% { opacity:1; transform:scale(1.15) } 73.5% { opacity:1; transform:scale(1) } 96% { opacity:1; transform:scale(1) } 100% { opacity:0; transform:scale(1) } }
+.cov6 { animation: cov6 10s linear infinite; transform: translateX(300px); }
+@keyframes cov6 { 0% { transform:translateX(0) } 40% { transform:translateX(0) } 44% { transform:translateX(300px) } 96% { transform:translateX(300px) } 100% { transform:translateX(0) } }
+.fl6 { opacity:0; animation: fl6 10s ease-in-out infinite; }
+@keyframes fl6 { 0% { opacity:0 } 43% { opacity:0 } 44.5% { opacity:.22 } 47% { opacity:0 } 100% { opacity:0 } }
+.hx6_0 { animation: hx6_0 10s ease-in-out infinite; }
+@keyframes hx6_0 { 0% { opacity:0 } 44% { opacity:0 } 46% { opacity:1 } 96% { opacity:1 } 100% { opacity:0 } }
+.cov7 { animation: cov7 10s linear infinite; transform: translateX(300px); }
+@keyframes cov7 { 0% { transform:translateX(0) } 46% { transform:translateX(0) } 50% { transform:translateX(300px) } 96% { transform:translateX(300px) } 100% { transform:translateX(0) } }
+.fl7 { opacity:0; animation: fl7 10s ease-in-out infinite; }
+@keyframes fl7 { 0% { opacity:0 } 49% { opacity:0 } 50.5% { opacity:.22 } 53% { opacity:0 } 100% { opacity:0 } }
+.hx7_0 { animation: hx7_0 10s ease-in-out infinite; }
+@keyframes hx7_0 { 0% { opacity:0 } 50% { opacity:0 } 52% { opacity:1 } 96% { opacity:1 } 100% { opacity:0 } }
+.hx7_1 { animation: hx7_1 10s ease-in-out infinite; }
+@keyframes hx7_1 { 0% { opacity:0 } 50% { opacity:0 } 52% { opacity:1 } 96% { opacity:1 } 100% { opacity:0 } }
+.lbl { opacity:0; animation: lbl 10s ease-in-out infinite; }
+@keyframes lbl { 0% { opacity:0 } 63% { opacity:0 } 64% { opacity:.9 } 74% { opacity:.9 } 76% { opacity:0 } 100% { opacity:0 } }
+.st0 { opacity:0; animation: st0 10s ease-in-out infinite; }
+@keyframes st0 { 0% { opacity:0 } 2% { opacity:0 } 3% { opacity:1 } 60% { opacity:1 } 61% { opacity:0 } 100% { opacity:0 } }
+.st1 { opacity:0; animation: st1 10s ease-in-out infinite; }
+@keyframes st1 { 0% { opacity:0 } 61% { opacity:0 } 62% { opacity:1 } 77% { opacity:1 } 78% { opacity:0 } 100% { opacity:0 } }
+.st2 {  animation: st2 10s ease-in-out infinite; }
+@keyframes st2 { 0% { opacity:0 } 78% { opacity:0 } 79% { opacity:1 } 96% { opacity:1 } 97% { opacity:0 } 100% { opacity:0 } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B0F14"/><stop offset="1" stop-color="#16202B"/></linearGradient><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#FFFFFF" opacity=".035"/></pattern><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<rect width="1200" height="400" rx="14" fill="url(#bg)"/>
+<rect width="1200" height="400" rx="14" fill="url(#scan)"/>
+<text x="60" y="70" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#7D8590" font-weight="normal" text-anchor="start" >$ ./assembler program.as</text>
+<text x="60" y="135" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="54" fill="#E6EDF3" font-weight="bold" text-anchor="start" >Two-Pass</text>
+<text x="60" y="195" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="54" fill="#FFB000" font-weight="bold" text-anchor="start" >Assembler</text>
+<rect class="blink" x="352" y="155" width="26" height="44" fill="#FFB000"/>
+<text x="60" y="240" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#E6EDF3" font-weight="normal" text-anchor="start" >Assembly source in, machine code out.</text>
+<text x="60" y="266" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#7D8590" font-weight="normal" text-anchor="start" >ANSI C90 · 12 modules · 27 instructions · 35 error checks</text>
+<g class="pill0"><rect x="60" y="305" width="62" height="32" rx="16" fill="none" stroke="#7D8590" stroke-width="2"/><text x="91.0" y="327" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#7D8590" font-weight="bold" text-anchor="middle" >.as</text></g>
+<text x="132" y="327" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#7D8590" font-weight="normal" text-anchor="middle" >→</text>
+<g class="pill1"><rect x="142" y="305" width="62" height="32" rx="16" fill="none" stroke="#7D8590" stroke-width="2"/><text x="173.0" y="327" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#7D8590" font-weight="bold" text-anchor="middle" >.am</text></g>
+<text x="214" y="327" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#7D8590" font-weight="normal" text-anchor="middle" >→</text>
+<g class="pill2"><rect x="224" y="305" width="62" height="32" rx="16" fill="none" stroke="#1E9E4A" stroke-width="2"/><text x="255.0" y="327" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#1E9E4A" font-weight="bold" text-anchor="middle" >.ob</text></g>
+<text x="296" y="327" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#7D8590" font-weight="normal" text-anchor="middle" >·</text>
+<g class="pill3"><rect x="306" y="305" width="62" height="32" rx="16" fill="none" stroke="#1E9E4A" stroke-width="2"/><text x="337.0" y="327" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#1E9E4A" font-weight="bold" text-anchor="middle" >.ent</text></g>
+<text x="378" y="327" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#7D8590" font-weight="normal" text-anchor="middle" >·</text>
+<g class="pill4"><rect x="388" y="305" width="62" height="32" rx="16" fill="none" stroke="#1E9E4A" stroke-width="2"/><text x="419.0" y="327" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#1E9E4A" font-weight="bold" text-anchor="middle" >.ext</text></g>
+<rect x="590" y="34" width="580" height="332" rx="10" fill="#0D1117" stroke="#30363D"/>
+<rect x="590" y="34" width="580" height="30" rx="10" fill="#161B22"/>
+<rect x="590" y="54" width="580" height="10" fill="#161B22"/>
+<circle cx="608" cy="49" r="5" fill="#D93025" opacity=".8"/>
+<circle cx="626" cy="49" r="5" fill="#E37400" opacity=".8"/>
+<circle cx="644" cy="49" r="5" fill="#1E9E4A" opacity=".8"/>
+<text x="680" y="54" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7D8590" font-weight="normal" text-anchor="start" >valid1.as</text>
+<text x="960" y="54" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#7D8590" font-weight="normal" text-anchor="start" >valid1.ob</text>
+<line x1="942" y1="64" x2="942" y2="330" stroke="#30363D"/>
+<line x1="590" y1="330" x2="1170" y2="330" stroke="#30363D"/>
+<clipPath id="codeclip"><rect x="590" y="64" width="350" height="266"/></clipPath>
+<text x="958" y="86" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#7D8590" font-weight="normal" text-anchor="start" >28 8</text>
+<text x="606" y="108" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#484F58" font-weight="normal" text-anchor="start" > 2</text>
+<rect class="fl0" x="594" y="89" width="346" height="26" rx="4" fill="#FFB000"/>
+<g class="hx0_0"><text x="958" y="108" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E6EDF3" font-weight="normal" text-anchor="start" >0100 40 18 22 00</text></g>
+<text x="606" y="134" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#484F58" font-weight="normal" text-anchor="start" > 3</text>
+<rect class="fl1" x="594" y="115" width="346" height="26" rx="4" fill="#FFB000"/>
+<g class="hx1_0"><text x="958" y="134" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E6EDF3" font-weight="normal" text-anchor="start" >0104 80 18 81 00</text></g>
+<text x="606" y="160" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#484F58" font-weight="normal" text-anchor="start" > 4</text>
+<rect class="fl2" x="594" y="141" width="346" height="26" rx="4" fill="#FFB000"/>
+<g class="hx2_0"><text x="958" y="160" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E6EDF3" font-weight="normal" text-anchor="start" >0108 0A 00 A6 28</text></g>
+<text x="606" y="186" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#484F58" font-weight="normal" text-anchor="start" > 5</text>
+<rect class="fl3" x="594" y="167" width="346" height="26" rx="4" fill="#FFB000"/>
+<g class="hx3_0"><text x="958" y="186" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E6EDF3" font-weight="normal" text-anchor="start" >0112 04 00 06 58</text></g>
+<text x="606" y="212" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#484F58" font-weight="normal" text-anchor="start" > 6</text>
+<rect class="fl4" x="594" y="193" width="346" height="26" rx="4" fill="#FFB000"/>
+<g class="hx4_0"><text x="958" y="212" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E6EDF3" font-weight="normal" text-anchor="start" >0116 04 00 05 54</text></g>
+<text x="606" y="238" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#484F58" font-weight="normal" text-anchor="start" > 7</text>
+<rect class="fl5" x="594" y="219" width="346" height="26" rx="4" fill="#FFB000"/>
+<g class="hx5_0"><text x="958" y="238" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E6EDF3" font-weight="normal" text-anchor="start" >0120       A6 3C</text></g>
+<g class="unk"><text x="958" y="238" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E37400" font-weight="bold" text-anchor="start" >     ?? ??</text></g>
+<g class="fix"><text x="958" y="238" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#FFB000" font-weight="bold" text-anchor="start" >     F8 FF</text></g>
+<text x="606" y="264" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#484F58" font-weight="normal" text-anchor="start" > 8</text>
+<rect class="fl6" x="594" y="245" width="346" height="26" rx="4" fill="#FFB000"/>
+<g class="hx6_0"><text x="958" y="264" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E6EDF3" font-weight="normal" text-anchor="start" >0124 00 00 00 FC</text></g>
+<text x="606" y="290" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#484F58" font-weight="normal" text-anchor="start" > 9</text>
+<rect class="fl7" x="594" y="271" width="346" height="26" rx="4" fill="#FFB000"/>
+<g class="hx7_0"><text x="958" y="290" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E6EDF3" font-weight="normal" text-anchor="start" >0128 64 00 00 00</text></g>
+<g class="hx7_1"><text x="958" y="316" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E6EDF3" font-weight="normal" text-anchor="start" >0132 CE FF FF FF</text></g>
+<g clip-path="url(#codeclip)"><text x="638" y="108" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E6EDF3" font-weight="normal" text-anchor="start" >MAIN: add $1, $2, $3</text><rect class="cov0" x="636" y="91" width="300" height="24" fill="#0D1117"/><text x="638" y="134" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E6EDF3" font-weight="normal" text-anchor="start" >      sub $4, $1, $3</text><rect class="cov1" x="636" y="117" width="300" height="24" fill="#0D1117"/><text x="638" y="160" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E6EDF3" font-weight="normal" text-anchor="start" >      addi $5, 10, $6</text><rect class="cov2" x="636" y="143" width="300" height="24" fill="#0D1117"/><text x="638" y="186" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E6EDF3" font-weight="normal" text-anchor="start" >LOOP: sw $0, 4, $6</text><rect class="cov3" x="636" y="169" width="300" height="24" fill="#0D1117"/><text x="638" y="212" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E6EDF3" font-weight="normal" text-anchor="start" >      lw $0, 4, $5</text><rect class="cov4" x="636" y="195" width="300" height="24" fill="#0D1117"/><text x="638" y="238" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E6EDF3" font-weight="normal" text-anchor="start" >      bne $5, $6, LOOP</text><rect class="cov5" x="636" y="221" width="300" height="24" fill="#0D1117"/><text x="638" y="264" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E6EDF3" font-weight="normal" text-anchor="start" >      hlt</text><rect class="cov6" x="636" y="247" width="300" height="24" fill="#0D1117"/><text x="638" y="290" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#E6EDF3" font-weight="normal" text-anchor="start" >NUM:  .dw 100, -50</text><rect class="cov7" x="636" y="273" width="300" height="24" fill="#0D1117"/></g>
+<rect class="lbl" x="634" y="168" width="52" height="25" rx="4" fill="none" stroke="#FFB000" stroke-width="2"/>
+<path class="lbl" d="M688 180 C 920 180, 898 232, 996 232" fill="none" stroke="#FFB000" stroke-width="2" stroke-dasharray="5 4"/>
+<g class="st0"><text x="606" y="352" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#7D8590" font-weight="bold" text-anchor="start" >pass 1 · encoding, labels left blank</text></g>
+<g class="st1"><text x="606" y="352" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#FFB000" font-weight="bold" text-anchor="start" >pass 2 · LOOP = 0112, distance -8</text></g>
+<g class="st2"><text x="606" y="352" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#1E9E4A" font-weight="bold" text-anchor="start" >✓ 0 errors · valid1.ob written</text></g>
+</svg>

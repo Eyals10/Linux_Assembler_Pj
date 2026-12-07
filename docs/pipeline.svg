@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450" role="img" aria-label="Animated pipeline: valid2.as goes through the pre-assembler, the .am file, the first pass, the second pass and the output writer, which writes the .ob, .ent and .ext files. A glowing dot moves along the arrows and each stage lights up in turn. The pre-assembler uses the macro table, both passes use the symbol table, and any error stops that file and moves on to the next one.">
+<style>
+text { white-space: pre; }
+.out0 { transform-box: fill-box; transform-origin: center; animation: out0 10s ease-in-out infinite; }
+@keyframes out0 { 0% { opacity:0; transform:scale(.4) } 68% { opacity:0; transform:scale(.4) } 70% { opacity:1; transform:scale(1.15) } 71.5% { opacity:1; transform:scale(1) } 96% { opacity:1; transform:scale(1) } 100% { opacity:0; transform:scale(1) } }
+.out1 { transform-box: fill-box; transform-origin: center; animation: out1 10s ease-in-out infinite; }
+@keyframes out1 { 0% { opacity:0; transform:scale(.4) } 71% { opacity:0; transform:scale(.4) } 73% { opacity:1; transform:scale(1.15) } 74.5% { opacity:1; transform:scale(1) } 96% { opacity:1; transform:scale(1) } 100% { opacity:0; transform:scale(1) } }
+.out2 { transform-box: fill-box; transform-origin: center; animation: out2 10s ease-in-out infinite; }
+@keyframes out2 { 0% { opacity:0; transform:scale(.4) } 74% { opacity:0; transform:scale(.4) } 76% { opacity:1; transform:scale(1.15) } 77.5% { opacity:1; transform:scale(1) } 96% { opacity:1; transform:scale(1) } 100% { opacity:0; transform:scale(1) } }
+.done { animation: done 10s ease-in-out infinite; }
+@keyframes done { 0% { opacity:0 } 78% { opacity:0 } 80% { opacity:1 } 96% { opacity:1 } 100% { opacity:0 } }
+.g_pre { opacity:0; animation: g_pre 10s ease-in-out infinite; }
+@keyframes g_pre { 0% { opacity:0 } 7% { opacity:0 } 8% { opacity:1 } 15% { opacity:1 } 17% { opacity:0 } 100% { opacity:0 } }
+.g_first { opacity:0; animation: g_first 10s ease-in-out infinite; }
+@keyframes g_first { 0% { opacity:0 } 29% { opacity:0 } 30% { opacity:1 } 37% { opacity:1 } 39% { opacity:0 } 100% { opacity:0 } }
+.g_second { opacity:0; animation: g_second 10s ease-in-out infinite; }
+@keyframes g_second { 0% { opacity:0 } 42% { opacity:0 } 43% { opacity:1 } 50% { opacity:1 } 52% { opacity:0 } 100% { opacity:0 } }
+.g_out { opacity:0; animation: g_out 10s ease-in-out infinite; }
+@keyframes g_out { 0% { opacity:0 } 55% { opacity:0 } 56% { opacity:1 } 63% { opacity:1 } 65% { opacity:0 } 100% { opacity:0 } }
+.ar0 { stroke-dasharray:36 36; stroke-dashoffset:36; opacity:0; animation: ar0 10s linear infinite; }
+@keyframes ar0 { 0% { stroke-dashoffset:36; opacity:0 } 2% { stroke-dashoffset:36; opacity:1 } 7% { stroke-dashoffset:0; opacity:1 } 14% { stroke-dashoffset:0; opacity:0 } 100% { stroke-dashoffset:0; opacity:0 } }
+.ar1 { stroke-dasharray:36 36; stroke-dashoffset:36; opacity:0; animation: ar1 10s linear infinite; }
+@keyframes ar1 { 0% { stroke-dashoffset:36; opacity:0 } 15% { stroke-dashoffset:36; opacity:1 } 20% { stroke-dashoffset:0; opacity:1 } 27% { stroke-dashoffset:0; opacity:0 } 100% { stroke-dashoffset:0; opacity:0 } }
+.ar2 { stroke-dasharray:36 36; stroke-dashoffset:36; opacity:0; animation: ar2 10s linear infinite; }
+@keyframes ar2 { 0% { stroke-dashoffset:36; opacity:0 } 24% { stroke-dashoffset:36; opacity:1 } 29% { stroke-dashoffset:0; opacity:1 } 36% { stroke-dashoffset:0; opacity:0 } 100% { stroke-dashoffset:0; opacity:0 } }
+.ar3 { stroke-dasharray:36 36; stroke-dashoffset:36; opacity:0; animation: ar3 10s linear infinite; }
+@keyframes ar3 { 0% { stroke-dashoffset:36; opacity:0 } 37% { stroke-dashoffset:36; opacity:1 } 42% { stroke-dashoffset:0; opacity:1 } 49% { stroke-dashoffset:0; opacity:0 } 100% { stroke-dashoffset:0; opacity:0 } }
+.ar4 { stroke-dasharray:36 36; stroke-dashoffset:36; opacity:0; animation: ar4 10s linear infinite; }
+@keyframes ar4 { 0% { stroke-dashoffset:36; opacity:0 } 50% { stroke-dashoffset:36; opacity:1 } 55% { stroke-dashoffset:0; opacity:1 } 62% { stroke-dashoffset:0; opacity:0 } 100% { stroke-dashoffset:0; opacity:0 } }
+.ar5 { stroke-dasharray:36 36; stroke-dashoffset:36; opacity:0; animation: ar5 10s linear infinite; }
+@keyframes ar5 { 0% { stroke-dashoffset:36; opacity:0 } 63% { stroke-dashoffset:36; opacity:1 } 68% { stroke-dashoffset:0; opacity:1 } 75% { stroke-dashoffset:0; opacity:0 } 100% { stroke-dashoffset:0; opacity:0 } }
+.dot0 { opacity:0; animation: dot 10s linear 0s infinite; }
+.dot1 { opacity:0; animation: dot 10s linear 0.06s infinite; }
+.dot2 { opacity:0; animation: dot 10s linear 0.12s infinite; }
+.dot3 { opacity:0; animation: dot 10s linear 0.18s infinite; }
+@keyframes dot { 0% { transform:translate(120px,205.0px); opacity:0 } 2% { transform:translate(120px,205.0px); opacity:0 } 2.5% { transform:translate(120px,205.0px); opacity:1 } 6.5% { transform:translate(154px,205.0px); opacity:1 } 7% { transform:translate(154px,205.0px); opacity:0 } 15% { transform:translate(315px,205.0px); opacity:0 } 15.5% { transform:translate(315px,205.0px); opacity:1 } 19.5% { transform:translate(349px,205.0px); opacity:1 } 20% { transform:translate(349px,205.0px); opacity:0 } 24% { transform:translate(455px,205.0px); opacity:0 } 24.5% { transform:translate(455px,205.0px); opacity:1 } 28.5% { transform:translate(489px,205.0px); opacity:1 } 29% { transform:translate(489px,205.0px); opacity:0 } 37% { transform:translate(650px,205.0px); opacity:0 } 37.5% { transform:translate(650px,205.0px); opacity:1 } 41.5% { transform:translate(684px,205.0px); opacity:1 } 42% { transform:translate(684px,205.0px); opacity:0 } 50% { transform:translate(845px,205.0px); opacity:0 } 50.5% { transform:translate(845px,205.0px); opacity:1 } 54.5% { transform:translate(879px,205.0px); opacity:1 } 55% { transform:translate(879px,205.0px); opacity:0 } 63% { transform:translate(1040px,205.0px); opacity:0 } 63.5% { transform:translate(1040px,205.0px); opacity:1 } 67.5% { transform:translate(1074px,205.0px); opacity:1 } 68% { transform:translate(1074px,205.0px); opacity:0 } 100% { transform:translate(1074px,205.0px); opacity:0 } }
+.sym0 { animation: sym0 10s ease-in-out infinite; }
+@keyframes sym0 { 0% { opacity:0 } 31.0% { opacity:0 } 33.0% { opacity:1 } 96% { opacity:1 } 100% { opacity:0 } }
+.sym1 { animation: sym1 10s ease-in-out infinite; }
+@keyframes sym1 { 0% { opacity:0 } 32.5% { opacity:0 } 34.5% { opacity:1 } 96% { opacity:1 } 100% { opacity:0 } }
+.sym2 { animation: sym2 10s ease-in-out infinite; }
+@keyframes sym2 { 0% { opacity:0 } 34.0% { opacity:0 } 36.0% { opacity:1 } 96% { opacity:1 } 100% { opacity:0 } }
+.sym3 { animation: sym3 10s ease-in-out infinite; }
+@keyframes sym3 { 0% { opacity:0 } 35.5% { opacity:0 } 37.5% { opacity:1 } 96% { opacity:1 } 100% { opacity:0 } }
+.ent { transform-box: fill-box; transform-origin: center; animation: ent 10s ease-in-out infinite; }
+@keyframes ent { 0% { opacity:0; transform:scale(.4) } 45% { opacity:0; transform:scale(.4) } 47% { opacity:1; transform:scale(1.15) } 48.5% { opacity:1; transform:scale(1) } 96% { opacity:1; transform:scale(1) } 100% { opacity:0; transform:scale(1) } }
+.ln_pre { opacity:0; animation: ln_pre 10s linear infinite; }
+@keyframes ln_pre { 0% { opacity:0; stroke-dashoffset:0 } 7% { opacity:0; stroke-dashoffset:0 } 8% { opacity:1; stroke-dashoffset:-10 } 15% { opacity:1; stroke-dashoffset:-60 } 16% { opacity:0; stroke-dashoffset:-60 } 100% { opacity:0; stroke-dashoffset:-60 } }
+.ln_first { opacity:0; animation: ln_first 10s linear infinite; }
+@keyframes ln_first { 0% { opacity:0; stroke-dashoffset:0 } 29% { opacity:0; stroke-dashoffset:0 } 30% { opacity:1; stroke-dashoffset:-10 } 37% { opacity:1; stroke-dashoffset:-60 } 38% { opacity:0; stroke-dashoffset:-60 } 100% { opacity:0; stroke-dashoffset:-60 } }
+.ln_second { opacity:0; animation: ln_second 10s linear infinite; }
+@keyframes ln_second { 0% { opacity:0; stroke-dashoffset:0 } 42% { opacity:0; stroke-dashoffset:0 } 43% { opacity:1; stroke-dashoffset:-10 } 50% { opacity:1; stroke-dashoffset:-60 } 51% { opacity:0; stroke-dashoffset:-60 } 100% { opacity:0; stroke-dashoffset:-60 } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs><filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8C959F"/></marker></defs>
+<rect width="1200" height="450" rx="12" fill="#F6F8FA"/>
+<rect x="160" y="40" width="880" height="44" rx="10" fill="#FDECEA" stroke="#D93025" stroke-opacity=".35"/>
+<text x="600" y="67" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#D93025" font-weight="bold" text-anchor="middle" >any error → print  file:line: error: message  → stop this file, go on to the next</text>
+<line x1="237.5" y1="150" x2="237.5" y2="84" stroke="#D93025" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="572.5" y1="150" x2="572.5" y2="84" stroke="#D93025" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="767.5" y1="150" x2="767.5" y2="84" stroke="#D93025" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M20 175 h88 l12 12 v48 h-100 z" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/><path d="M108 175 v12 h12" fill="none" stroke="#D0D7DE" stroke-width="1.5"/><text x="70.0" y="210.0" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#57606A" font-weight="bold" text-anchor="middle" >valid2.as</text>
+<path d="M355 175 h88 l12 12 v48 h-100 z" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/><path d="M443 175 v12 h12" fill="none" stroke="#D0D7DE" stroke-width="1.5"/><text x="405.0" y="210.0" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#57606A" font-weight="bold" text-anchor="middle" >valid2.am</text>
+<g class="out0"><path d="M1080 152 h88 l12 12 v20 h-100 z" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/><path d="M1168 152 v12 h12" fill="none" stroke="#D0D7DE" stroke-width="1.5"/><text x="1130.0" y="173.0" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#1E9E4A" font-weight="bold" text-anchor="middle" >valid2.ob</text></g>
+<g class="out1"><path d="M1080 189 h88 l12 12 v20 h-100 z" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/><path d="M1168 189 v12 h12" fill="none" stroke="#D0D7DE" stroke-width="1.5"/><text x="1130.0" y="210.0" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#1E9E4A" font-weight="bold" text-anchor="middle" >valid2.ent</text></g>
+<g class="out2"><path d="M1080 226 h88 l12 12 v20 h-100 z" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/><path d="M1168 226 v12 h12" fill="none" stroke="#D0D7DE" stroke-width="1.5"/><text x="1130.0" y="247.0" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#1E9E4A" font-weight="bold" text-anchor="middle" >valid2.ext</text></g>
+<g class="done"><text x="1130" y="292" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1E9E4A" font-weight="bold" text-anchor="middle" >✓ 0 errors</text></g>
+<rect class="g_pre" x="157" y="147" width="161" height="116" rx="14" fill="none" stroke="#FFB000" stroke-width="5" filter="url(#glow)"/>
+<rect x="160" y="150" width="155" height="110" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/>
+<rect class="g_pre" x="160" y="150" width="155" height="110" rx="12" fill="none" stroke="#FFB000" stroke-width="2.5"/>
+<text x="237.5" y="188" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#1F2328" font-weight="bold" text-anchor="middle" >Pre-assembler</text>
+<text x="237.5" y="216" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606A" font-weight="normal" text-anchor="middle" >expands mcro … mcroend</text>
+<text x="237.5" y="236" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606A" font-weight="normal" text-anchor="middle" >writes the .am file</text>
+<rect class="g_first" x="492" y="147" width="161" height="116" rx="14" fill="none" stroke="#FFB000" stroke-width="5" filter="url(#glow)"/>
+<rect x="495" y="150" width="155" height="110" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/>
+<rect class="g_first" x="495" y="150" width="155" height="110" rx="12" fill="none" stroke="#FFB000" stroke-width="2.5"/>
+<text x="572.5" y="188" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#1F2328" font-weight="bold" text-anchor="middle" >First pass</text>
+<text x="572.5" y="216" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606A" font-weight="normal" text-anchor="middle" >builds symbol table</text>
+<text x="572.5" y="236" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606A" font-weight="normal" text-anchor="middle" >encodes, leaves blanks</text>
+<rect class="g_second" x="687" y="147" width="161" height="116" rx="14" fill="none" stroke="#FFB000" stroke-width="5" filter="url(#glow)"/>
+<rect x="690" y="150" width="155" height="110" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/>
+<rect class="g_second" x="690" y="150" width="155" height="110" rx="12" fill="none" stroke="#FFB000" stroke-width="2.5"/>
+<text x="767.5" y="188" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#1F2328" font-weight="bold" text-anchor="middle" >Second pass</text>
+<text x="767.5" y="216" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606A" font-weight="normal" text-anchor="middle" >fills label addresses</text>
+<text x="767.5" y="236" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606A" font-weight="normal" text-anchor="middle" >marks .entry, .extern</text>
+<rect class="g_out" x="882" y="147" width="161" height="116" rx="14" fill="none" stroke="#FFB000" stroke-width="5" filter="url(#glow)"/>
+<rect x="885" y="150" width="155" height="110" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/>
+<rect class="g_out" x="885" y="150" width="155" height="110" rx="12" fill="none" stroke="#FFB000" stroke-width="2.5"/>
+<text x="962.5" y="188" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#1F2328" font-weight="bold" text-anchor="middle" >Output writer</text>
+<text x="962.5" y="216" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606A" font-weight="normal" text-anchor="middle" >runs only on 0 errors</text>
+<text x="962.5" y="236" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606A" font-weight="normal" text-anchor="middle" >writes hex and lists</text>
+<line x1="120" y1="205.0" x2="158" y2="205.0" stroke="#8C959F" stroke-width="2" marker-end="url(#head)"/>
+<line class="ar0" x1="120" y1="205.0" x2="156" y2="205.0" stroke="#FFB000" stroke-width="7" stroke-linecap="round" filter="url(#glow)"/>
+<line class="ar0" x1="120" y1="205.0" x2="156" y2="205.0" stroke="#FFB000" stroke-width="3" stroke-linecap="round"/>
+<line x1="315" y1="205.0" x2="353" y2="205.0" stroke="#8C959F" stroke-width="2" marker-end="url(#head)"/>
+<line class="ar1" x1="315" y1="205.0" x2="351" y2="205.0" stroke="#FFB000" stroke-width="7" stroke-linecap="round" filter="url(#glow)"/>
+<line class="ar1" x1="315" y1="205.0" x2="351" y2="205.0" stroke="#FFB000" stroke-width="3" stroke-linecap="round"/>
+<line x1="455" y1="205.0" x2="493" y2="205.0" stroke="#8C959F" stroke-width="2" marker-end="url(#head)"/>
+<line class="ar2" x1="455" y1="205.0" x2="491" y2="205.0" stroke="#FFB000" stroke-width="7" stroke-linecap="round" filter="url(#glow)"/>
+<line class="ar2" x1="455" y1="205.0" x2="491" y2="205.0" stroke="#FFB000" stroke-width="3" stroke-linecap="round"/>
+<line x1="650" y1="205.0" x2="688" y2="205.0" stroke="#8C959F" stroke-width="2" marker-end="url(#head)"/>
+<line class="ar3" x1="650" y1="205.0" x2="686" y2="205.0" stroke="#FFB000" stroke-width="7" stroke-linecap="round" filter="url(#glow)"/>
+<line class="ar3" x1="650" y1="205.0" x2="686" y2="205.0" stroke="#FFB000" stroke-width="3" stroke-linecap="round"/>
+<line x1="845" y1="205.0" x2="883" y2="205.0" stroke="#8C959F" stroke-width="2" marker-end="url(#head)"/>
+<line class="ar4" x1="845" y1="205.0" x2="881" y2="205.0" stroke="#FFB000" stroke-width="7" stroke-linecap="round" filter="url(#glow)"/>
+<line class="ar4" x1="845" y1="205.0" x2="881" y2="205.0" stroke="#FFB000" stroke-width="3" stroke-linecap="round"/>
+<line x1="1040" y1="205.0" x2="1078" y2="205.0" stroke="#8C959F" stroke-width="2" marker-end="url(#head)"/>
+<line class="ar5" x1="1040" y1="205.0" x2="1076" y2="205.0" stroke="#FFB000" stroke-width="7" stroke-linecap="round" filter="url(#glow)"/>
+<line class="ar5" x1="1040" y1="205.0" x2="1076" y2="205.0" stroke="#FFB000" stroke-width="3" stroke-linecap="round"/>
+<g class="dot0"><circle r="7" fill="#FFB000" fill-opacity="1"/></g>
+<g class="dot1"><circle r="5.5" fill="#FFB000" fill-opacity="0.5"/></g>
+<g class="dot2"><circle r="4.5" fill="#FFB000" fill-opacity="0.35"/></g>
+<g class="dot3"><circle r="3.5" fill="#FFB000" fill-opacity="0.2"/></g>
+<g class="dot0"><circle r="12" fill="#FFB000" opacity=".45" filter="url(#glow)"/></g>
+<rect x="160" y="310" width="155" height="112" rx="12" fill="#FFFFFF" stroke="#D0D7DE"/>
+<text x="237" y="334" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1F2328" font-weight="bold" text-anchor="middle" >Macro table</text>
+<text x="176" y="360" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1F2328" font-weight="normal" text-anchor="start" >PRINT_SETUP</text>
+<text x="176" y="380" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#57606A" font-weight="normal" text-anchor="start" >  la MSG</text>
+<text x="176" y="400" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#57606A" font-weight="normal" text-anchor="start" >  call helper</text>
+<rect x="495" y="310" width="350" height="112" rx="12" fill="#FFFFFF" stroke="#D0D7DE"/>
+<text x="670" y="334" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1F2328" font-weight="bold" text-anchor="middle" >Symbol table</text>
+<g class="sym0"><text x="515" y="362" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1F2328" font-weight="normal" text-anchor="start" >START  0100</text><text x="515" y="377" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#57606A" font-weight="normal" text-anchor="start" >code</text></g>
+<g class="sym1"><text x="685" y="362" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1F2328" font-weight="normal" text-anchor="start" >DONE   0116</text><text x="685" y="377" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#57606A" font-weight="normal" text-anchor="start" >code</text></g>
+<g class="sym2"><text x="515" y="396" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1F2328" font-weight="normal" text-anchor="start" >MSG    0120</text><text x="515" y="411" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#57606A" font-weight="normal" text-anchor="start" >data</text></g>
+<g class="sym3"><text x="685" y="396" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#1F2328" font-weight="normal" text-anchor="start" >helper 0000</text><text x="685" y="411" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#57606A" font-weight="normal" text-anchor="start" >external</text></g>
+<g class="ent"><rect x="555" y="366" width="46" height="18" rx="9" fill="#1E9E4A"/><text x="578" y="379" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >entry</text></g>
+<line x1="237" y1="260" x2="237" y2="310" stroke="#8C959F" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line class="ln_pre" x1="237" y1="260" x2="237" y2="310" stroke="#FFB000" stroke-width="3" stroke-dasharray="5 5"/>
+<line x1="572" y1="260" x2="572" y2="310" stroke="#8C959F" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line class="ln_first" x1="572" y1="260" x2="572" y2="310" stroke="#FFB000" stroke-width="3" stroke-dasharray="5 5"/>
+<line x1="767" y1="260" x2="767" y2="310" stroke="#8C959F" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line class="ln_second" x1="767" y1="260" x2="767" y2="310" stroke="#FFB000" stroke-width="3" stroke-dasharray="5 5"/>
+</svg>
